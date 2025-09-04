@@ -1,0 +1,12 @@
+---
+title: "HelloWorld.md"
+author: "Sneha"
+date: "2025-09-04"
+output: word_document
+---
+
+```{r setup, include=FALSE}
+knitr::opts_chunk$set(echo = TRUE)
+```
+
+## This is a markdown file
